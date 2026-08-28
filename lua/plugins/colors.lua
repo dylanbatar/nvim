@@ -3,6 +3,7 @@ function enable_transparency()
 end
 
 return {
+    -- kanagawa
     {
 	"rebelot/kanagawa.nvim",
 	priority = 1000,
@@ -12,11 +13,14 @@ return {
 	end
     },
     {
+	"ellisonleao/gruvbox.nvim",
+    },
+    {
 	"nvim-lualine/lualine.nvim",
 	dependencies = { "nvim-tree/nvim-web-devicons" },
 	opts = {
 	    options = {
-		theme = "molokai"
+		theme = "gruvbox_light"
 	    }
 	}
     }
